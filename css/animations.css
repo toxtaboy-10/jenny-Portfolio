@@ -1,0 +1,11 @@
+#loader{position:fixed;inset:0;background:var(--bg);display:grid;place-items:center;z-index:999;font:800 2rem monospace;color:var(--fg);transition:opacity .6s,visibility .6s}#loader.done{opacity:0;visibility:hidden}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+.float{animation:fl 5s ease-in-out infinite}.f2{animation-delay:-1s}.f3{animation-delay:-2s}.f4{animation-delay:-3s}
+@keyframes fl{50%{transform:translateY(-14px) rotate(3deg)}}
+.avatar{animation:fl 7s ease-in-out infinite}.type i{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.scroll{animation:fl 2s infinite}
+.cursor-dot,.cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:1000;border-radius:50%;display:none}
+.cursor-dot{width:8px;height:8px;background:var(--fg);box-shadow:0 0 12px var(--glow)}.cursor-ring{width:36px;height:36px;border:1.5px solid var(--p);transition:width .25s,height .25s}
+.cursor-ring.hov{width:60px;height:60px;border-color:var(--g)}
+@media(hover:hover) and (pointer:fine){body.cur,body.cur a,body.cur button{cursor:none}body.cur .cursor-dot,body.cur .cursor-ring{display:block}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}

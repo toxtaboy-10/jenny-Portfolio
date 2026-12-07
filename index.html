@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jenny.DEV — Frontend Developer Portfolio</title>
+<meta name="description" content="Portfolio of Jenny, beginner frontend developer. HTML, CSS and JavaScript.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050505'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23ffffff' font-family='monospace'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/themes.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div id="loader"><span>Jenny<b>.DEV</b></span></div>
+<div class="cursor-dot"></div><div class="cursor-ring"></div>
+<canvas id="bg" aria-hidden="true"></canvas><div class="grid-bg" aria-hidden="true"></div>
+<header class="nav" id="nav">
+ <a href="#home" class="logo">Jenny<b>.DEV</b></a>
+ <nav id="menu" aria-label="Main"><a href="#home" data-i18n="nav_home">Home</a><a href="#about" data-i18n="nav_about">About</a><a href="#skills" data-i18n="nav_skills">Skills</a><a href="#projects" data-i18n="nav_projects">Projects</a><a href="#gallery" data-i18n="nav_gallery">Gallery</a><a href="#certificates" data-i18n="nav_certs">Certificates</a><a href="#test" data-i18n="nav_test">Test</a><a href="#contact" data-i18n="nav_contact">Contact</a></nav>
+ <select id="lang" aria-label="Language"><option value="uz">UZ</option><option value="en">EN</option><option value="ar">AR</option><option value="zh">中文</option><option value="hi">HI</option><option value="ru">RU</option></select>
+ <button id="theme" aria-label="Toggle light / dark theme">◐</button>
+ <button id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</header>
+<main>
+<section id="home" class="hero"><div class="wrap hero-grid">
+ <div class="reveal"><p class="eyebrow" data-i18n="hello">Hello, I'm Jenny</p><h1>Jenny <b></b>DEV</b></h1><h2 class="grad">Frontend Developer</h2>
+ <p class="type"><span id="typed"></span><i>|</i></p><p class="lead" data-i18n="intro">A 14-year-old beginner learning frontend development with HTML, CSS and JavaScript.</p>
+ <div class="btns"><a class="btn magnet" href="#about" data-i18n="explore">Explore My World</a><a class="btn ghost magnet" href="#projects" data-i18n="viewp">View My Projects</a></div></div>
+ <div class="avatar-wrap" id="tilt-hero"><span class="float f1">&lt;/&gt;</span><span class="float f2">{ }</span><span class="float f3">CSS</span><span class="float f4">JS</span>
+ <img class="avatar" src="assets/images/kamola-1.webp" alt="Kamola" width="439" height="320"></div>
+</div><a href="#about" class="scroll" aria-label="Scroll">⌄</a></section>
+
+<section id="about" class="sec"><div class="wrap"><h2 class="title" data-i18n="nav_about">About</h2><div class="about-grid"><img class="about-photo" src="assets/images/kamola-4.webp" alt="Kamola portrait" loading="lazy">
+ <article class="card tilt reveal"><h3>Kamoladdinova Kamola</h3><p>Frontend Developer · Beginner</p><p data-i18n="interests">Interests: programming, technology, creativity and learning.</p></article></div><div class="cards">
+ <article class="card tilt reveal"><b class="num" data-count="14">0</b><p data-i18n="age">Years old</p></article>
+ <article class="card tilt reveal"><b class="num" data-count="3">0</b><p data-i18n="langs">Core languages: HTML · CSS · JS</p></article>
+ <article class="card tilt reveal"><b class="num" data-count="6">0</b><p data-i18n="ui">Interface languages</p></article></div></div></section>
+
+<section id="skills" class="sec alt"><div class="wrap"><h2 class="title" data-i18n="nav_skills">Skills</h2><p class="note" data-i18n="skillnote">Illustrative, editable values — not verified assessments.</p><div class="cards" id="skillgrid"></div></div></section>
+
+<section id="projects" class="sec"><div class="wrap"><h2 class="title" data-i18n="nav_projects">Projects</h2><p class="note">Sample projects — replace with real ones.</p>
+<div class="filters"><button class="chip on" data-f="all">All</button><button class="chip" data-f="web">Web</button><button class="chip" data-f="ui">UI</button><button class="chip" data-f="js">JS</button></div><div class="cards" id="projgrid"></div></div></section>
+
+<section id="gallery" class="sec alt"><div class="wrap"><h2 class="title" data-i18n="nav_gallery">Gallery</h2><div class="masonry" id="galgrid"></div></div></section>
+
+<section id="certificates" class="sec"><div class="wrap"><h2 class="title" data-i18n="nav_certs">Certificates</h2><div class="empty card"><p data-i18n="certempty">No certificates yet — real ones will appear here once added.</p></div></div></section>
+
+<section id="test" class="sec alt"><div class="wrap"><h2 class="title" data-i18n="nav_test">Test</h2><div class="card quiz" id="quiz"></div></div></section>
+
+<section class="sec"><div class="wrap two">
+ <div><h2 class="title">Terminal</h2><div class="term" id="term"><div id="tout"></div><div class="tin"><span>kamola@dev:~$</span><input id="tin" aria-label="Terminal" autocomplete="off" spellcheck="false"></div></div></div>
+ <div><h2 class="title">Playground</h2><div class="card ed"><textarea id="ehtml" aria-label="HTML"></textarea><textarea id="ecss" aria-label="CSS"></textarea><textarea id="ejs" aria-label="JS"></textarea><div class="btns"><button class="btn" id="run">Run</button><button class="btn ghost" id="reset">Reset</button></div><iframe id="prev" sandbox="allow-scripts" title="Preview"></iframe></div></div></div></section>
+
+<section class="sec alt"><div class="wrap two">
+ <div><h2 class="title">GitHub</h2><div class="card" id="gh"><input id="ghuser" value="octocat" aria-label="GitHub username"><button class="btn" id="ghgo">Load</button><ul id="ghlist"></ul></div></div>
+ <div><h2 class="title">AI Assistant</h2><div class="card ai"><div id="aimsg"></div><div class="tin"><input id="aiin" placeholder="Ask about Kamola…" aria-label="Question"><button class="btn" id="aisend">→</button></div><small>Demo with predefined answers. No backend, no API keys.</small></div>
+ <h2 class="title mt">Music</h2><div class="card" id="music"><p id="mtitle">No audio files added yet</p><div class="btns"><button class="btn ghost" id="mprev">⏮</button><button class="btn" id="mplay">▶</button><button class="btn ghost" id="mnext">⏭</button></div><input type="range" id="mprog" value="0" aria-label="Progress"><input type="range" id="mvol" min="0" max="1" step=".05" value=".7" aria-label="Volume"></div></div></div></section>
+
+<section id="contact" class="sec"><div class="wrap"><h2 class="title" data-i18n="nav_contact">Contact</h2><form class="card" id="form" novalidate>
+ <label><span data-i18n="f_name">Name</span><input name="n" required></label><label><span data-i18n="f_email">Email</span><input name="e" type="email" required></label><label><span data-i18n="f_msg">Message</span><textarea name="m" required></textarea></label>
+ <button class="btn magnet" type="submit" data-i18n="send">Send</button><p id="fmsg" role="status"></p><small>Frontend-only: delivering messages needs an external service (e.g. Formspree) or a backend.</small></form></div></section>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="card"><button id="mclose" aria-label="Close">✕</button><div id="mbody"></div></div></div>
+<footer>© 2026 KAMOLA.DEV</footer>
+<script src="js/translations.js"></script><script src="js/main.js"></script><script src="js/animations.js"></script><script src="js/cursor.js"></script><script src="js/quiz.js"></script><script src="js/terminal.js"></script><script src="js/code-editor.js"></script><script src="js/github.js"></script><script src="js/ai-assistant.js"></script><script src="js/music-player.js"></script>
+</body></html>
